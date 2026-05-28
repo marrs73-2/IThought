@@ -80,7 +80,7 @@
 @font-face {
   font-family: 'NotCourierSans';
   src: url('/fonts/NotCourierSans.ttf') format('truetype');
-  font-weight: bold;
+  font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
@@ -88,15 +88,23 @@
 @font-face {
   font-family: 'Fira';
   src: url('/fonts/FiraSans-Regular.ttf') format('truetype');
-  font-weight: bold;
+  font-weight: normal;
   font-style: normal;
   font-display: swap;
+}
+
+@font-face {
+    font-family: 'Fira';
+    src: url('/fonts/FiraSans-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
 }
 
 
 
 .md-typeset {
-  font-family: 'Onest', 'DotGothic16', 'Noto Sans', 'Roboto', 'Segoe UI', sans-serif !important;
+  font-family: 'Fira', 'DotGothic16', 'Noto Sans', 'Roboto', 'Segoe UI', sans-serif !important;
 }
 
 
